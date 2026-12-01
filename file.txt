@@ -1,1 +1,6 @@
 Welcome to CMRIT Git Lab
+class Main{
+  public static void main(String[] arge){
+    System.out.println("Namaskara");
+  }
+}
